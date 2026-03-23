@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বাহিরদিয়া জামে মসজিদ — এসো গড়ি আল্লাহর ঘর</title>
+    <meta name="description" content="বাহিরদিয়া জামে মসজিদ ও মাদ্রাসা পুনর্নির্মাণ প্রকল্প। আপনার দান হতে পারে পরকালে আপনার নাজাতের উসিলা।">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: { 50:'#ecfdf5',100:'#d1fae5',200:'#a7f3d0',300:'#6ee7b7',400:'#34d399',500:'#10b981',600:'#059669',700:'#047857',800:'#065f46',900:'#064e3b' },
+                        gold: { 100:'#fef3c7',200:'#fde68a',300:'#fcd34d',400:'#fbbf24',500:'#d4a574',600:'#b8860b',700:'#92400e' },
+                        sand: { 50:'#fdfbf7',100:'#faf7f2',200:'#f5f0e8' }
+                    },
+                    fontFamily: {
+                        bengali: ['"Noto Sans Bengali"','sans-serif'],
+                        arabic: ['"Amiri"','serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-bengali bg-sand-50 text-gray-800 overflow-x-hidden">
+
+    <!-- ===== NAVBAR ===== -->
+    <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <a href="#hero" class="flex items-center gap-2 group">
+                    <div class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-primary-700 flex items-center justify-center text-white shadow-lg group-hover:scale-105 transition-transform">
+                        <i class="fas fa-mosque text-lg md:text-xl"></i>
+                    </div>
+                    <div class="leading-tight">
+                        <span class="block text-sm md:text-base font-bold text-white nav-text-transition">বাহিরদিয়া জামে মসজিদ</span>
+                        <span class="block text-[10px] md:text-xs text-primary-200 nav-text-transition">এসো গড়ি আল্লাহর ঘর</span>
+                    </div>
+                </a>
+                <div class="hidden md:flex items-center gap-1">
+                    <a href="#about" class="nav-link">সম্পর্কে</a>
+                    <a href="#gallery" class="nav-link">গ্যালারি</a>
+                    <a href="#progress" class="nav-link">অগ্রগতি</a>
+                    <a href="#fund" class="nav-link">তহবিল</a>
+                    <a href="#donate" class="nav-link-cta">
+                        <i class="fas fa-hand-holding-heart mr-1"></i> দান করুন
+                    </a>
+                </div>
+                <button id="mobileMenuBtn" class="md:hidden text-white text-2xl p-2" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="md:hidden hidden bg-primary-900/98 backdrop-blur-lg border-t border-primary-700">
+            <div class="px-4 py-4 space-y-1">
+                <a href="#about" class="mobile-nav-link">সম্পর্কে</a>
+                <a href="#gallery" class="mobile-nav-link">গ্যালারি</a>
+                <a href="#progress" class="mobile-nav-link">অগ্রগতি</a>
+                <a href="#fund" class="mobile-nav-link">তহবিল</a>
+                <a href="#donate" class="mobile-nav-link bg-gold-400/20 text-gold-300 font-semibold">
+                    <i class="fas fa-hand-holding-heart mr-2"></i>দান করুন
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="images/1.jpg" alt="বাহিরদিয়া জামে মসজিদ" class="w-full h-full object-cover" id="heroImg">
+            <div class="absolute inset-0 bg-gradient-to-b from-primary-900/80 via-primary-900/70 to-primary-900/90"></div>
+        </div>
+        <div class="islamic-pattern-overlay"></div>
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+            <div class="mb-6 animate-fadeInDown">
+                <span class="inline-block px-4 py-1.5 bg-gold-400/20 border border-gold-400/40 rounded-full text-gold-300 text-sm font-medium tracking-wide">
+                    بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ
+                </span>
+            </div>
+            <h1 class="text-3xl sm:text-4xl md:text-6xl font-extrabold text-white mb-4 animate-fadeInUp leading-tight">
+                বাহিরদিয়া জামে মসজিদ
+            </h1>
+            <p class="text-lg sm:text-xl md:text-2xl text-primary-200 font-semibold mb-6 animate-fadeInUp animation-delay-200">
+                এসো গড়ি আল্লাহর ঘর
+            </p>
+            <div class="max-w-2xl mx-auto mb-8 animate-fadeInUp animation-delay-400">
+                <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-5 md:p-6">
+                    <i class="fas fa-quote-left text-gold-400 text-xl mb-3 block"></i>
+                    <p class="text-white/90 text-sm md:text-base leading-relaxed italic">
+                        "যে ব্যক্তি আল্লাহর সন্তুষ্টির জন্য একটি মসজিদ নির্মাণ করবে, আল্লাহ তার জন্য জান্নাতে একটি ঘর নির্মাণ করবেন।"
+                    </p>
+                    <p class="text-gold-300 text-xs mt-2 font-medium">— আল-হাদিস (বুখারী ও মুসলিম)</p>
+                </div>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-3 justify-center animate-fadeInUp animation-delay-600">
+                <a href="#donate" class="btn-gold">
+                    <i class="fas fa-hand-holding-heart mr-2"></i> দান করুন
+                </a>
+                <a href="#about" class="btn-outline-white">
+                    <i class="fas fa-info-circle mr-2"></i> বিস্তারিত জানুন
+                </a>
+            </div>
+        </div>
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+            <a href="#about" class="text-white/60 hover:text-white transition-colors">
+                <i class="fas fa-chevron-down text-2xl"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== STATS BAR ===== -->
+    <section class="bg-primary-800 py-6 md:py-8">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            <div class="stat-item">
+                <div class="text-2xl md:text-4xl font-extrabold text-white" data-count="500000" data-prefix="৳">৳০</div>
+                <p class="text-primary-200 text-xs md:text-sm mt-1">লক্ষ্যমাত্রা</p>
+            </div>
+            <div class="stat-item">
+                <div class="text-2xl md:text-4xl font-extrabold text-gold-400" data-count="0" data-prefix="৳">৳০</div>
+                <p class="text-primary-200 text-xs md:text-sm mt-1">সংগৃহীত</p>
+            </div>
+            <div class="stat-item">
+                <div class="text-2xl md:text-4xl font-extrabold text-white" data-count="0" data-suffix="+">০</div>
+                <p class="text-primary-200 text-xs md:text-sm mt-1">দাতা</p>
+            </div>
+            <div class="stat-item">
+                <div class="text-2xl md:text-4xl font-extrabold text-white" data-count="0" data-suffix="%">০%</div>
+                <p class="text-primary-200 text-xs md:text-sm mt-1">কাজ সম্পন্ন</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="py-16 md:py-24 bg-sand-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="section-badge">আমাদের সম্পর্কে</span>
+                <h2 class="section-title">মসজিদ ও মাদ্রাসা পুনর্নির্মাণ প্রকল্প</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+                <div class="relative group">
+                    <div class="absolute -inset-4 bg-primary-200/50 rounded-3xl rotate-2 group-hover:rotate-1 transition-transform"></div>
+                    <img src="images/2.jpg" alt="মসজিদের বর্তমান অবস্থা" class="relative rounded-2xl shadow-xl w-full h-auto object-cover aspect-[4/3]">
+                </div>
+                <div class="space-y-5">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-primary-50 text-primary-700 rounded-full text-sm font-medium">
+                        <i class="fas fa-mosque"></i> আমাদের গল্প
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-bold text-gray-900">আমাদের প্রাণের গ্রাম বাহিরদিয়া</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        আমাদের এই গ্রামে অবস্থিত ছোট মসজিদ ও মাদ্রাসাটি আমাদের আধ্যাত্মিক শান্তি এবং আমাদের সন্তানদের দ্বীনি শিক্ষার মূল কেন্দ্র। কিন্তু বর্তমানে মুসল্লিদের সংখ্যা বৃদ্ধি এবং স্থাপনাটির জরাজীর্ণ অবস্থার কারণে আমরা সবাই মিলে এই মসজিদ ও মাদ্রাসাটি নতুন করে পুনর্নির্মাণের এক মহৎ উদ্যোগ গ্রহণ করেছি।
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        একটি আধুনিক মসজিদ এবং আমাদের শিশুদের জন্য একটি সুন্দর মাদ্রাসার পরিবেশ গড়ে তোলা এখন সময়ের দাবি। এটি আমাদের সবার জন্য একটি <strong class="text-primary-700">'সদকা-এ-জারিয়া'</strong> বা পরকালীন চিরস্থায়ী পাথেয়।
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                        <div class="flex items-start gap-3 p-3 bg-white rounded-xl border border-gray-100 shadow-sm">
+                            <div class="w-10 h-10 rounded-lg bg-primary-100 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-mosque text-primary-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-sm text-gray-900">আধুনিক মসজিদ</h4>
+                                <p class="text-xs text-gray-500">প্রশস্ত ও সুন্দর নামাজের জায়গা</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 p-3 bg-white rounded-xl border border-gray-100 shadow-sm">
+                            <div class="w-10 h-10 rounded-lg bg-gold-100 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-book-quran text-gold-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-sm text-gray-900">মাদ্রাসা</h4>
+                                <p class="text-xs text-gray-500">শিশুদের দ্বীনি শিক্ষার কেন্দ্র</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 p-3 bg-white rounded-xl border border-gray-100 shadow-sm">
+                            <div class="w-10 h-10 rounded-lg bg-blue-100 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-users text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-sm text-gray-900">কমিউনিটি</h4>
+                                <p class="text-xs text-gray-500">সকলের ঐক্যবদ্ধ প্রচেষ্টা</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 p-3 bg-white rounded-xl border border-gray-100 shadow-sm">
+                            <div class="w-10 h-10 rounded-lg bg-rose-100 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-heart text-rose-500"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-sm text-gray-900">সদকা-এ-জারিয়া</h4>
+                                <p class="text-xs text-gray-500">চিরস্থায়ী সওয়াবের মাধ্যম</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== OUR GOALS ===== -->
+    <section class="py-16 md:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="section-badge">আমাদের লক্ষ্য</span>
+                <h2 class="section-title">এই প্রকল্পের মূল উদ্দেশ্য</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="goal-card">
+                    <div class="goal-icon bg-primary-100 text-primary-600">
+                        <i class="fas fa-compass-drafting text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">নকশা ও নির্মাণ আপডেট</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">মসজিদ ও মাদ্রাসা কমপ্লেক্সের নতুন নকশা ও নির্মাণ কাজের নিয়মিত আপডেট প্রদান।</p>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon bg-gold-100 text-gold-600">
+                        <i class="fas fa-file-invoice-dollar text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">স্বচ্ছ হিসাব প্রদান</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">নির্মাণ তহবিলের আয়-ব্যয়ের স্বচ্ছ ও নিখুঁত হিসাব সকলের সামনে উপস্থাপন।</p>
+                </div>
+                <div class="goal-card sm:col-span-2 lg:col-span-1">
+                    <div class="goal-icon bg-blue-100 text-blue-600">
+                        <i class="fas fa-people-group text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">ঐক্যবদ্ধ প্রচেষ্টা</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">বাহিরদিয়া গ্রামের সকল স্তরের মানুষকে এক সুতায় গেঁথে এই বিশাল কাজটি সম্পন্ন করা।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GALLERY SECTION ===== -->
+    <section id="gallery" class="py-16 md:py-24 bg-sand-100">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="section-badge">গ্যালারি</span>
+                <h2 class="section-title">মসজিদ ও প্রকল্পের ছবি</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4">
+                <div class="gallery-item col-span-2 md:col-span-2 md:row-span-2 cursor-pointer" onclick="openLightbox(0)">
+                    <img src="images/1.jpg" alt="মসজিদের ছবি ১" class="w-full h-full object-cover rounded-2xl" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand text-2xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item cursor-pointer" onclick="openLightbox(1)">
+                    <img src="images/2.jpg" alt="মসজিদের ছবি ২" class="w-full h-full object-cover rounded-2xl" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand text-xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item cursor-pointer" onclick="openLightbox(2)">
+                    <img src="images/3.jpg" alt="মসজিদের ছবি ৩" class="w-full h-full object-cover rounded-2xl" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand text-xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item cursor-pointer" onclick="openLightbox(3)">
+                    <img src="images/4.jpg" alt="মসজিদের ছবি ৪" class="w-full h-full object-cover rounded-2xl" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand text-xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item col-span-2 md:col-span-2 cursor-pointer" onclick="openLightbox(4)">
+                    <img src="images/5.jpg" alt="মসজিদের ছবি ৫" class="w-full h-full object-cover rounded-2xl" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand text-2xl"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="fixed inset-0 z-[100] bg-black/95 hidden items-center justify-center" onclick="closeLightbox(event)">
+        <button onclick="closeLightbox()" class="absolute top-4 right-4 text-white text-3xl hover:text-gold-400 transition-colors z-10">
+            <i class="fas fa-xmark"></i>
+        </button>
+        <button onclick="prevImage(event)" class="absolute left-4 top-1/2 -translate-y-1/2 text-white text-3xl hover:text-gold-400 transition-colors z-10 bg-black/40 w-12 h-12 rounded-full flex items-center justify-center">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button onclick="nextImage(event)" class="absolute right-4 top-1/2 -translate-y-1/2 text-white text-3xl hover:text-gold-400 transition-colors z-10 bg-black/40 w-12 h-12 rounded-full flex items-center justify-center">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <img id="lightboxImg" src="" alt="" class="max-w-[90vw] max-h-[85vh] object-contain rounded-lg shadow-2xl">
+    </div>
+
+    <!-- ===== PROGRESS UPDATES ===== -->
+    <section id="progress" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="section-badge">নির্মাণ অগ্রগতি</span>
+                <h2 class="section-title">প্রকল্পের সর্বশেষ আপডেট</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="max-w-3xl mx-auto mb-12">
+                <div class="bg-white rounded-2xl border border-gray-200 shadow-sm p-6">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-sm font-semibold text-gray-700">সামগ্রিক অগ্রগতি</span>
+                        <span class="text-sm font-bold text-primary-600" id="progressPercent">০%</span>
+                    </div>
+                    <div class="w-full bg-gray-100 rounded-full h-4 overflow-hidden">
+                        <div id="progressBar" class="h-full bg-gradient-to-r from-primary-500 to-primary-600 rounded-full transition-all duration-1000 ease-out relative" style="width: 0%">
+                            <div class="absolute inset-0 bg-white/20 animate-shimmer"></div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between mt-2 text-xs text-gray-400">
+                        <span>শুরু</span>
+                        <span>সম্পন্ন</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Timeline -->
+            <div class="max-w-3xl mx-auto">
+                <div class="relative">
+                    <div class="absolute left-6 md:left-8 top-0 bottom-0 w-0.5 bg-primary-200"></div>
+                    
+                    <div class="timeline-item" data-aos>
+                        <div class="timeline-dot active">
+                            <i class="fas fa-flag text-[10px]"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="flex items-center gap-2 mb-1">
+                                <span class="text-xs bg-primary-100 text-primary-700 px-2 py-0.5 rounded-full font-medium">সর্বশেষ</span>
+                                <span class="text-xs text-gray-400">মার্চ ২০২৬</span>
+                            </div>
+                            <h4 class="font-bold text-gray-900">প্রকল্প ঘোষণা ও তহবিল সংগ্রহ শুরু</h4>
+                            <p class="text-sm text-gray-500 mt-1">মসজিদ ও মাদ্রাসা পুনর্নির্মাণের জন্য আনুষ্ঠানিকভাবে প্রকল্প ঘোষণা এবং তহবিল সংগ্রহ কার্যক্রম শুরু হয়েছে।</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" data-aos>
+                        <div class="timeline-dot">
+                            <i class="fas fa-clock text-[10px]"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="text-xs text-gray-400">আসন্ন</span>
+                            <h4 class="font-bold text-gray-900">নকশা চূড়ান্তকরণ</h4>
+                            <p class="text-sm text-gray-500 mt-1">মসজিদ কমপ্লেক্সের স্থাপত্য নকশা চূড়ান্ত করা হবে এবং সকলের মতামত নেওয়া হবে।</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" data-aos>
+                        <div class="timeline-dot">
+                            <i class="fas fa-clock text-[10px]"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="text-xs text-gray-400">পরিকল্পিত</span>
+                            <h4 class="font-bold text-gray-900">নির্মাণ কাজ শুরু</h4>
+                            <p class="text-sm text-gray-500 mt-1">ইনশাআল্লাহ, পর্যাপ্ত তহবিল সংগ্রহের পর নির্মাণ কাজ শুরু হবে।</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FUND TRANSPARENCY ===== -->
+    <section id="fund" class="py-16 md:py-24 bg-sand-100">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="section-badge">তহবিল হিসাব</span>
+                <h2 class="section-title">স্বচ্ছ আয়-ব্যয়ের হিসাব</h2>
+                <div class="section-divider"></div>
+                <p class="text-gray-500 max-w-2xl mx-auto mt-4 text-sm">
+                    আমরা প্রতিটি টাকার হিসাব স্বচ্ছভাবে রাখছি। আপনার দান কোথায় ব্যয় হচ্ছে তা এখানে দেখুন।
+                </p>
+            </div>
+
+            <!-- Fund Summary Cards -->
+            <div class="grid sm:grid-cols-3 gap-4 md:gap-6 max-w-4xl mx-auto mb-10">
+                <div class="fund-card bg-gradient-to-br from-primary-600 to-primary-700 text-white">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-11 h-11 bg-white/20 rounded-xl flex items-center justify-center">
+                            <i class="fas fa-arrow-down text-lg"></i>
+                        </div>
+                        <span class="text-sm text-primary-100 font-medium">মোট আয়</span>
+                    </div>
+                    <p class="text-2xl md:text-3xl font-extrabold" id="totalIncome">৳০</p>
+                </div>
+                <div class="fund-card bg-gradient-to-br from-rose-500 to-rose-600 text-white">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-11 h-11 bg-white/20 rounded-xl flex items-center justify-center">
+                            <i class="fas fa-arrow-up text-lg"></i>
+                        </div>
+                        <span class="text-sm text-rose-100 font-medium">মোট ব্যয়</span>
+                    </div>
+                    <p class="text-2xl md:text-3xl font-extrabold" id="totalExpense">৳০</p>
+                </div>
+                <div class="fund-card bg-gradient-to-br from-blue-500 to-blue-600 text-white">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-11 h-11 bg-white/20 rounded-xl flex items-center justify-center">
+                            <i class="fas fa-wallet text-lg"></i>
+                        </div>
+                        <span class="text-sm text-blue-100 font-medium">ব্যালেন্স</span>
+                    </div>
+                    <p class="text-2xl md:text-3xl font-extrabold" id="totalBalance">৳০</p>
+                </div>
+            </div>
+
+            <!-- Transaction Table -->
+            <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+                <div class="p-4 md:p-6 border-b border-gray-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <h3 class="font-bold text-gray-900"><i class="fas fa-list-ul mr-2 text-primary-600"></i>লেনদেনের বিবরণ</h3>
+                    <div class="flex gap-2">
+                        <button class="filter-btn active" data-filter="all">সকল</button>
+                        <button class="filter-btn" data-filter="income">আয়</button>
+                        <button class="filter-btn" data-filter="expense">ব্যয়</button>
+                    </div>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm">
+                        <thead>
+                            <tr class="bg-gray-50 text-left">
+                                <th class="px-4 md:px-6 py-3 font-semibold text-gray-600 text-xs uppercase tracking-wider">তারিখ</th>
+                                <th class="px-4 md:px-6 py-3 font-semibold text-gray-600 text-xs uppercase tracking-wider">বিবরণ</th>
+                                <th class="px-4 md:px-6 py-3 font-semibold text-gray-600 text-xs uppercase tracking-wider text-right">পরিমাণ</th>
+                            </tr>
+                        </thead>
+                        <tbody id="transactionTable">
+                            <tr class="border-t border-gray-50">
+                                <td colspan="3" class="px-6 py-12 text-center text-gray-400">
+                                    <i class="fas fa-inbox text-3xl mb-3 block"></i>
+                                    এখনো কোনো লেনদেন নেই। শীঘ্রই আপডেট আসছে।
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== DONATION SECTION ===== -->
+    <section id="donate" class="py-16 md:py-24 bg-gradient-to-br from-primary-800 via-primary-900 to-primary-800 relative overflow-hidden">
+        <div class="islamic-pattern-overlay opacity-[0.03]"></div>
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="text-center mb-12">
+                <span class="inline-block px-4 py-1.5 bg-gold-400/20 border border-gold-400/30 rounded-full text-gold-300 text-sm font-medium mb-4">দান করুন</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-3">আল্লাহর ঘর নির্মাণে শরিক হোন</h2>
+                <div class="w-16 h-1 bg-gold-400 mx-auto rounded-full mb-4"></div>
+                <p class="text-primary-200 max-w-2xl mx-auto text-sm md:text-base">
+                    আপনার ছোট একটি দান হতে পারে পরকালে আপনার নাজাতের উসিলা। নিচের যেকোনো মাধ্যমে আপনার আমানত পাঠাতে পারেন।
+                </p>
+            </div>
+
+            <!-- Donation Tabs -->
+            <div class="max-w-2xl mx-auto">
+                <div class="flex justify-center mb-6 bg-primary-700/50 rounded-2xl p-1.5">
+                    <button class="donate-tab active" data-tab="bkash">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Bkash_Logo.svg/1200px-Bkash_Logo.svg.png" alt="bKash" class="w-5 h-5 object-contain" onerror="this.style.display='none'">
+                        বিকাশ
+                    </button>
+                    <button class="donate-tab" data-tab="nagad">
+                        <img src="https://nagad.com.bd/wp-content/uploads/2023/02/nagad-logo.png" alt="Nagad" class="w-5 h-5 object-contain" onerror="this.style.display='none'">
+                        নগদ
+                    </button>
+                    <button class="donate-tab" data-tab="bank">
+                        <i class="fas fa-building-columns"></i>
+                        ব্যাংক
+                    </button>
+                </div>
+
+                <!-- bKash Panel -->
+                <div class="donate-panel active" id="panel-bkash">
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-[#E2136E]/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-mobile-screen text-4xl text-[#E2136E]"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">বিকাশ (পার্সোনাল)</h3>
+                        <p class="text-gray-500 text-sm mb-6">Send Money অপশন ব্যবহার করুন</p>
+                        <div class="bg-gray-50 rounded-xl p-4 flex items-center justify-between gap-3 border border-gray-200">
+                            <div>
+                                <p class="text-xs text-gray-400 mb-0.5">বিকাশ নম্বর</p>
+                                <p class="text-2xl font-bold text-gray-900 tracking-wider" id="bkashNumber">শীঘ্রই আসছে</p>
+                            </div>
+                            <button onclick="copyNumber('bkashNumber')" class="copy-btn" title="কপি করুন">
+                                <i class="fas fa-copy"></i>
+                            </button>
+                        </div>
+                        <div class="mt-4 p-3 bg-amber-50 border border-amber-200 rounded-xl text-sm text-amber-700">
+                            <i class="fas fa-info-circle mr-1"></i> দান করার পর অবশ্যই রেফারেন্সে আপনার নাম লিখুন।
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nagad Panel -->
+                <div class="donate-panel" id="panel-nagad">
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-[#F6921E]/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-mobile-screen text-4xl text-[#F6921E]"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">নগদ</h3>
+                        <p class="text-gray-500 text-sm mb-6">Send Money অপশন ব্যবহার করুন</p>
+                        <div class="bg-gray-50 rounded-xl p-4 flex items-center justify-between gap-3 border border-gray-200">
+                            <div>
+                                <p class="text-xs text-gray-400 mb-0.5">নগদ নম্বর</p>
+                                <p class="text-2xl font-bold text-gray-900 tracking-wider" id="nagadNumber">শীঘ্রই আসছে</p>
+                            </div>
+                            <button onclick="copyNumber('nagadNumber')" class="copy-btn" title="কপি করুন">
+                                <i class="fas fa-copy"></i>
+                            </button>
+                        </div>
+                        <div class="mt-4 p-3 bg-amber-50 border border-amber-200 rounded-xl text-sm text-amber-700">
+                            <i class="fas fa-info-circle mr-1"></i> দান করার পর অবশ্যই রেফারেন্সে আপনার নাম লিখুন।
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bank Panel -->
+                <div class="donate-panel" id="panel-bank">
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-building-columns text-4xl text-blue-600"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">ব্যাংক ট্রান্সফার</h3>
+                        <p class="text-gray-500 text-sm mb-6">ব্যাংক অ্যাকাউন্টে সরাসরি পাঠান</p>
+                        <div class="space-y-3 text-left">
+                            <div class="bg-gray-50 rounded-xl p-4 border border-gray-200">
+                                <div class="grid grid-cols-2 gap-3 text-sm">
+                                    <div>
+                                        <p class="text-xs text-gray-400">ব্যাংকের নাম</p>
+                                        <p class="font-semibold text-gray-900">শীঘ্রই আসছে</p>
+                                    </div>
+                                    <div>
+                                        <p class="text-xs text-gray-400">শাখা</p>
+                                        <p class="font-semibold text-gray-900">শীঘ্রই আসছে</p>
+                                    </div>
+                                    <div>
+                                        <p class="text-xs text-gray-400">অ্যাকাউন্ট নাম</p>
+                                        <p class="font-semibold text-gray-900">শীঘ্রই আসছে</p>
+                                    </div>
+                                    <div>
+                                        <p class="text-xs text-gray-400">অ্যাকাউন্ট নম্বর</p>
+                                        <p class="font-semibold text-gray-900" id="bankAccount">শীঘ্রই আসছে</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <button onclick="copyNumber('bankAccount')" class="w-full py-2.5 bg-blue-50 text-blue-600 rounded-xl text-sm font-medium hover:bg-blue-100 transition-colors">
+                                <i class="fas fa-copy mr-1"></i> অ্যাকাউন্ট নম্বর কপি করুন
+                            </button>
+                        </div>
+                        <div class="mt-4 p-3 bg-amber-50 border border-amber-200 rounded-xl text-sm text-amber-700">
+                            <i class="fas fa-info-circle mr-1"></i> ট্রান্সফারের সময় বিবরণে আপনার নাম ও গ্রাম উল্লেখ করুন।
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== APPEAL SECTION ===== -->
+    <section class="py-16 md:py-20 bg-sand-50">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <div class="bg-white rounded-3xl shadow-lg border border-gray-100 p-8 md:p-12 relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-primary-500 via-gold-400 to-primary-500"></div>
+                <i class="fas fa-hands-praying text-5xl text-primary-600 mb-6"></i>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 mb-4">আপনার সহযোগিতা একান্ত কাম্য</h2>
+                <p class="text-gray-600 leading-relaxed max-w-2xl mx-auto mb-6">
+                    আমাদের একার পক্ষে এই বিশাল আর্থিক ভার বহন করা সম্ভব নয়। কিন্তু আমরা যদি ঐক্যবদ্ধ হই—কেউ <strong>এক বস্তা সিমেন্ট</strong>, কেউ <strong>এক গাড়ি ইট</strong>, কিংবা কেউ <strong>সামান্য আর্থিক অনুদান</strong> দিয়ে এগিয়ে আসি—তবে ইনশাআল্লাহ আল্লাহর এই ঘর ও ইলমের বাগানটি আমরা সুন্দরভাবে গড়ে তুলতে পারব।
+                </p>
+                <a href="#donate" class="btn-gold inline-flex">
+                    <i class="fas fa-hand-holding-heart mr-2"></i> এখনই দান করুন
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="py-16 md:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="section-badge">যোগাযোগ</span>
+                <h2 class="section-title">আমাদের সাথে যোগাযোগ করুন</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">
+                <div class="contact-card">
+                    <div class="w-14 h-14 bg-primary-100 rounded-2xl flex items-center justify-center mb-4">
+                        <i class="fas fa-location-dot text-2xl text-primary-600"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-900 mb-1">ঠিকানা</h3>
+                    <p class="text-gray-500 text-sm">বাহিরদিয়া গ্রাম</p>
+                </div>
+                <div class="contact-card">
+                    <div class="w-14 h-14 bg-green-100 rounded-2xl flex items-center justify-center mb-4">
+                        <i class="fab fa-whatsapp text-2xl text-green-600"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-900 mb-1">হোয়াটসঅ্যাপ</h3>
+                    <p class="text-gray-500 text-sm">শীঘ্রই আসছে</p>
+                </div>
+                <div class="contact-card sm:col-span-2 lg:col-span-1">
+                    <div class="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center mb-4">
+                        <i class="fas fa-envelope text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-900 mb-1">ইমেইল</h3>
+                    <p class="text-gray-500 text-sm">শীঘ্রই আসছে</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-gray-900 text-gray-400 pt-12 pb-6">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8 pb-8 border-b border-gray-800">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary-700 flex items-center justify-center text-white">
+                            <i class="fas fa-mosque"></i>
+                        </div>
+                        <div>
+                            <span class="block text-white font-bold">বাহিরদিয়া জামে মসজিদ</span>
+                            <span class="block text-xs text-gray-500">এসো গড়ি আল্লাহর ঘর</span>
+                        </div>
+                    </div>
+                    <p class="text-sm leading-relaxed">আল্লাহর ঘর ও দ্বীনি শিক্ষার পবিত্র প্রতিষ্ঠান পুনর্নির্মাণে আপনার সহযোগিতা আমাদের প্রেরণা।</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">দ্রুত লিংক</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#about" class="hover:text-primary-400 transition-colors">সম্পর্কে</a></li>
+                        <li><a href="#gallery" class="hover:text-primary-400 transition-colors">গ্যালারি</a></li>
+                        <li><a href="#progress" class="hover:text-primary-400 transition-colors">অগ্রগতি</a></li>
+                        <li><a href="#fund" class="hover:text-primary-400 transition-colors">তহবিল হিসাব</a></li>
+                        <li><a href="#donate" class="hover:text-primary-400 transition-colors">দান করুন</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">একটি কথা</h4>
+                    <blockquote class="text-sm italic border-l-2 border-gold-500 pl-3 text-gray-400">
+                        "তোমাদের সম্পদে দরিদ্রদের অধিকার রয়েছে।"
+                        <footer class="text-gold-500 text-xs mt-2 not-italic">— আল কুরআন</footer>
+                    </blockquote>
+                </div>
+            </div>
+            <div class="pt-6 text-center text-xs text-gray-600">
+                <p>© ২০২৬ বাহিরদিয়া জামে মসজিদ কমিটি। সর্বস্বত্ব সংরক্ষিত।</p>
+                <p class="mt-1">আল্লাহুম্মা তাকাব্বাল মিন্না — হে আল্লাহ, আমাদের থেকে কবুল করুন।</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-gray-900 text-white px-5 py-3 rounded-xl shadow-2xl flex items-center gap-2 text-sm">
+            <i class="fas fa-check-circle text-primary-400"></i>
+            <span id="toastMsg">কপি হয়েছে!</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
